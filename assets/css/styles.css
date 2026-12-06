@@ -395,7 +395,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .brand { display: inline-flex; align-items: center; flex: none; }
 /* One SVG lockup (mark + wordmark), about 4.2:1. Height drives the size. */
 .brand__logo {
-  display: block; height: 2.9rem; width: auto;
+  display: block; height: 3.3rem; width: auto;
   transition: transform 0.4s var(--ease-out), filter 0.4s var(--ease);
 }
 .brand:hover .brand__logo { transform: translateY(-1px); filter: brightness(1.08); }
@@ -1498,7 +1498,7 @@ a.reach__item:hover { background: rgba(36,51,79,0.9); }
 
 @media (max-width: 620px) {
   :root { --band: clamp(3.5rem, 12vw, 5rem); }
-  .brand__logo { height: 2.5rem; }
+  .brand__logo { height: 2.9rem; }
   .hero__proof { gap: 0 1.4rem; }
   .hero__proof div { min-width: 46%; }
   .btn { width: 100%; }
